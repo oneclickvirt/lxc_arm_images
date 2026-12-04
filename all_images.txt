@@ -17,6 +17,8 @@ alpine_3.23_3.23_arm64_cloud.tar.xz
 alpine_3.23_3.23_arm64_default.tar.xz
 alpine_3.24_3.24_arm64_cloud.tar.xz
 alpine_3.24_3.24_arm64_default.tar.xz
+alpine_3.25_3.25_arm64_cloud.tar.xz
+alpine_3.25_3.25_arm64_default.tar.xz
 alpine_edge_edge_arm64_cloud.tar.xz
 archlinux_current_current_arm64_cloud.tar.xz
 archlinux_current_current_arm64_default.tar.xz
